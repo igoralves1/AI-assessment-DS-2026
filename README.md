@@ -26,6 +26,7 @@ The survey is run independently of the ICARB-D consortium website (https://igora
 - Questionnaire (Word): [docs/ICARB-D-Annual-Survey-Dental-Schools.docx](docs/ICARB-D-Annual-Survey-Dental-Schools.docx)
 - Questionnaire (PDF): [docs/ICARB-D-Annual-Survey-Dental-Schools.pdf](docs/ICARB-D-Annual-Survey-Dental-Schools.pdf)
 - Codebook (one line per data column): [docs/codebook.csv](docs/codebook.csv)
+- **PAHO publications that inspired the survey** (four PDFs with credits and official links): [docs/paho/](docs/paho/)
 
 ## Proposed article title
 
