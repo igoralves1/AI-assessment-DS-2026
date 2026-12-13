@@ -1,0 +1,241 @@
+A15,country,A02,A03,A06,A07,CUR_index
+2026,Brazil,CA,Abroad Dental School 1,Orthodontics,COURSE-033,76.19047619047619
+2026,Brazil,CA,Abroad Dental School 3,Restorative Dentistry,COURSE-079,33.33333333333333
+2026,Brazil,FL,Abroad Dental School 0,Orthodontics,COURSE-080,55.55555555555555
+2026,Brazil,FL,Abroad Dental School 0,Restorative Dentistry,COURSE-100,37.5
+2026,Brazil,FL,Abroad Dental School 2,Periodontics,COURSE-034,70.37037037037037
+2026,Brazil,OH,Abroad Dental School 2,Prosthodontics,COURSE-046,44.44444444444445
+2026,Brazil,OH,Abroad Dental School 3,Prosthodontics,COURSE-219,48.14814814814816
+2026,Brazil,TX,Abroad Dental School 3,Periodontics,COURSE-187,43.33333333333333
+2026,Canada,CA,Abroad Dental School 1,Oral Radiology,COURSE-061,50.0
+2026,Canada,CA,Abroad Dental School 1,Prosthodontics,COURSE-121,14.285714285714288
+2026,Canada,CA,Abroad Dental School 3,Oral Radiology,COURSE-039,48.484848484848484
+2026,Canada,FL,Abroad Dental School 0,Prosthodontics,COURSE-084,45.83333333333333
+2026,Canada,FL,Abroad Dental School 3,Oral Radiology,COURSE-143,59.25925925925925
+2026,Canada,FL,Abroad Dental School 3,Periodontics,COURSE-071,70.83333333333334
+2026,Canada,MA,Abroad Dental School 1,Oral Radiology,COURSE-157,43.33333333333333
+2026,Canada,MA,Abroad Dental School 1,Orthodontics,COURSE-049,44.44444444444445
+2026,Canada,MA,Abroad Dental School 3,Prosthodontics,COURSE-091,48.14814814814816
+2026,Canada,NY,Abroad Dental School 3,Oral Radiology,COURSE-051,46.666666666666664
+2026,Canada,NY,Abroad Dental School 3,Oral Radiology,COURSE-175,59.25925925925925
+2026,Canada,NY,Abroad Dental School 3,Prosthodontics,COURSE-011,45.45454545454546
+2026,Canada,OH,Abroad Dental School 2,Prosthodontics,COURSE-194,41.66666666666667
+2026,Canada,TX,Abroad Dental School 1,Oral Radiology,COURSE-029,44.44444444444445
+2026,Canada,WA,Abroad Dental School 1,Orthodontics,COURSE-109,48.484848484848484
+2026,US,CA,CA Dental School 1,Oral Radiology,COURSE-045,40.74074074074075
+2026,US,CA,CA Dental School 1,Oral Radiology,COURSE-223,55.55555555555555
+2026,US,CA,CA Dental School 1,Orthodontics,COURSE-108,50.0
+2026,US,CA,CA Dental School 1,Prosthodontics,COURSE-059,53.333333333333336
+2026,US,CA,CA Dental School 1,Prosthodontics,COURSE-088,50.0
+2026,US,CA,CA Dental School 1,Restorative Dentistry,COURSE-182,48.14814814814816
+2026,US,CA,CA Dental School 2,Orthodontics,COURSE-047,41.66666666666667
+2026,US,CA,CA Dental School 3,Prosthodontics,COURSE-008,62.5
+2026,US,CA,CA Dental School 3,Restorative Dentistry,COURSE-063,73.33333333333334
+2026,US,CA,CA Dental School 3,Restorative Dentistry,COURSE-207,53.333333333333336
+2026,US,FL,FL Dental School 1,Restorative Dentistry,COURSE-087,55.55555555555555
+2026,US,FL,FL Dental School 1,Restorative Dentistry,COURSE-176,38.888888888888886
+2026,US,FL,FL Dental School 2,Oral Radiology,COURSE-095,56.66666666666668
+2026,US,FL,FL Dental School 2,Oral Radiology,COURSE-101,62.96296296296296
+2026,US,FL,FL Dental School 2,Oral Radiology,COURSE-217,46.666666666666664
+2026,US,FL,FL Dental School 2,Orthodontics,COURSE-086,38.095238095238095
+2026,US,FL,FL Dental School 2,Restorative Dentistry,COURSE-148,58.333333333333336
+2026,US,FL,FL Dental School 2,Restorative Dentistry,COURSE-206,53.333333333333336
+2026,US,FL,FL Dental School 3,Orthodontics,COURSE-191,42.857142857142854
+2026,US,FL,FL Dental School 3,Periodontics,COURSE-057,59.25925925925925
+2026,US,FL,FL Dental School 3,Prosthodontics,COURSE-147,46.666666666666664
+2026,US,FL,FL Dental School 3,Restorative Dentistry,COURSE-154,33.33333333333333
+2026,US,IL,IL Dental School 1,Periodontics,COURSE-040,46.666666666666664
+2026,US,IL,IL Dental School 1,Prosthodontics,COURSE-052,55.55555555555555
+2026,US,IL,IL Dental School 1,Prosthodontics,COURSE-140,72.22222222222221
+2026,US,IL,IL Dental School 1,Restorative Dentistry,COURSE-031,36.66666666666667
+2026,US,IL,IL Dental School 1,Restorative Dentistry,COURSE-096,59.25925925925925
+2026,US,IL,IL Dental School 1,Restorative Dentistry,COURSE-142,66.66666666666666
+2026,US,IL,IL Dental School 2,Oral Radiology,COURSE-009,44.44444444444445
+2026,US,IL,IL Dental School 2,Oral Radiology,COURSE-233,33.33333333333333
+2026,US,IL,IL Dental School 2,Orthodontics,COURSE-225,33.33333333333333
+2026,US,IL,IL Dental School 2,Periodontics,COURSE-035,51.85185185185185
+2026,US,IL,IL Dental School 2,Periodontics,COURSE-113,62.5
+2026,US,IL,IL Dental School 2,Prosthodontics,COURSE-065,43.33333333333333
+2026,US,IL,IL Dental School 2,Prosthodontics,COURSE-083,61.904761904761905
+2026,US,IL,IL Dental School 2,Restorative Dentistry,COURSE-018,39.393939393939384
+2026,US,IL,IL Dental School 2,Restorative Dentistry,COURSE-093,59.25925925925925
+2026,US,IL,IL Dental School 3,Oral Radiology,COURSE-128,54.166666666666664
+2026,US,IL,IL Dental School 3,Restorative Dentistry,COURSE-105,52.38095238095239
+2026,US,MA,MA Dental School 1,Orthodontics,COURSE-220,48.14814814814816
+2026,US,MA,MA Dental School 1,Orthodontics,COURSE-227,55.55555555555555
+2026,US,MA,MA Dental School 1,Periodontics,COURSE-160,51.515151515151516
+2026,US,MA,MA Dental School 1,Prosthodontics,COURSE-196,51.85185185185185
+2026,US,MA,MA Dental School 1,Restorative Dentistry,COURSE-103,43.33333333333333
+2026,US,MA,MA Dental School 1,Restorative Dentistry,COURSE-166,33.33333333333333
+2026,US,MA,MA Dental School 2,Orthodontics,COURSE-097,45.45454545454546
+2026,US,MA,MA Dental School 2,Orthodontics,COURSE-177,47.61904761904761
+2026,US,MA,MA Dental School 2,Orthodontics,COURSE-234,62.5
+2026,US,MA,MA Dental School 2,Prosthodontics,COURSE-153,27.27272727272727
+2026,US,MA,MA Dental School 3,Oral Radiology,COURSE-218,50.0
+2026,US,MA,MA Dental School 3,Orthodontics,COURSE-028,45.83333333333333
+2026,US,MA,MA Dental School 3,Restorative Dentistry,COURSE-026,70.83333333333334
+2026,US,MA,MA Dental School 3,Restorative Dentistry,COURSE-169,54.166666666666664
+2026,US,MA,MA Dental School 3,Restorative Dentistry,COURSE-199,45.83333333333333
+2026,US,NY,NY Dental School 1,Oral Radiology,COURSE-044,33.33333333333333
+2026,US,NY,NY Dental School 1,Orthodontics,COURSE-066,41.66666666666667
+2026,US,NY,NY Dental School 1,Orthodontics,COURSE-186,37.5
+2026,US,NY,NY Dental School 1,Periodontics,COURSE-132,48.14814814814816
+2026,US,NY,NY Dental School 1,Periodontics,COURSE-197,25.925925925925924
+2026,US,NY,NY Dental School 1,Restorative Dentistry,COURSE-073,58.333333333333336
+2026,US,NY,NY Dental School 2,Oral Radiology,COURSE-180,50.0
+2026,US,NY,NY Dental School 2,Orthodontics,COURSE-168,42.42424242424243
+2026,US,NY,NY Dental School 2,Restorative Dentistry,COURSE-085,30.303030303030305
+2026,US,NY,NY Dental School 2,Restorative Dentistry,COURSE-138,52.38095238095239
+2026,US,NY,NY Dental School 3,Oral Radiology,COURSE-056,45.83333333333333
+2026,US,NY,NY Dental School 3,Oral Radiology,COURSE-075,66.66666666666666
+2026,US,NY,NY Dental School 3,Oral Radiology,COURSE-230,20.833333333333336
+2026,US,NY,NY Dental School 3,Orthodontics,COURSE-020,48.14814814814816
+2026,US,NY,NY Dental School 3,Prosthodontics,COURSE-141,71.42857142857143
+2026,US,NY,NY Dental School 3,Restorative Dentistry,COURSE-027,56.66666666666668
+2026,US,NY,NY Dental School 3,Restorative Dentistry,COURSE-115,59.25925925925925
+2026,US,OH,OH Dental School 1,Oral Radiology,COURSE-114,51.515151515151516
+2026,US,OH,OH Dental School 1,Orthodontics,COURSE-159,76.19047619047619
+2026,US,OH,OH Dental School 1,Periodontics,COURSE-123,37.03703703703704
+2026,US,OH,OH Dental School 2,Orthodontics,COURSE-239,62.5
+2026,US,OH,OH Dental School 2,Periodontics,COURSE-149,56.66666666666668
+2026,US,OH,OH Dental School 3,Orthodontics,COURSE-152,55.55555555555555
+2026,US,OH,OH Dental School 3,Periodontics,COURSE-082,54.166666666666664
+2026,US,OH,OH Dental School 3,Prosthodontics,COURSE-050,60.0
+2026,US,OH,OH Dental School 3,Prosthodontics,COURSE-068,55.55555555555555
+2026,US,TX,TX Dental School 1,Oral Radiology,COURSE-204,43.33333333333333
+2026,US,TX,TX Dental School 1,Orthodontics,COURSE-125,50.0
+2026,US,TX,TX Dental School 1,Prosthodontics,COURSE-015,23.809523809523807
+2026,US,TX,TX Dental School 1,Prosthodontics,COURSE-107,36.66666666666667
+2026,US,TX,TX Dental School 2,Periodontics,COURSE-048,66.66666666666666
+2026,US,TX,TX Dental School 2,Periodontics,COURSE-139,59.25925925925925
+2026,US,TX,TX Dental School 2,Restorative Dentistry,COURSE-164,55.55555555555555
+2026,US,TX,TX Dental School 2,Restorative Dentistry,COURSE-214,33.33333333333333
+2026,US,TX,TX Dental School 3,Oral Radiology,COURSE-174,22.222222222222225
+2026,US,TX,TX Dental School 3,Oral Radiology,COURSE-229,87.5
+2026,US,TX,TX Dental School 3,Orthodontics,COURSE-072,62.96296296296296
+2026,US,TX,TX Dental School 3,Orthodontics,COURSE-089,59.25925925925925
+2026,US,TX,TX Dental School 3,Periodontics,COURSE-058,41.66666666666667
+2026,US,TX,TX Dental School 3,Periodontics,COURSE-195,47.61904761904761
+2026,US,TX,TX Dental School 3,Restorative Dentistry,COURSE-054,52.38095238095239
+2026,US,WA,WA Dental School 1,Oral Radiology,COURSE-006,43.33333333333333
+2026,US,WA,WA Dental School 1,Orthodontics,COURSE-076,60.0
+2026,US,WA,WA Dental School 1,Periodontics,COURSE-016,40.74074074074075
+2026,US,WA,WA Dental School 1,Periodontics,COURSE-038,36.66666666666667
+2026,US,WA,WA Dental School 1,Restorative Dentistry,COURSE-002,23.809523809523807
+2026,US,WA,WA Dental School 1,Restorative Dentistry,COURSE-094,50.0
+2026,US,WA,WA Dental School 1,Restorative Dentistry,COURSE-131,33.33333333333333
+2026,US,WA,WA Dental School 2,Prosthodontics,COURSE-150,33.33333333333333
+2026,US,WA,WA Dental School 3,Restorative Dentistry,COURSE-041,46.666666666666664
+2026,US,WA,WA Dental School 3,Restorative Dentistry,COURSE-102,41.66666666666667
+2027,Brazil,CA,Abroad Dental School 3,Orthodontics,COURSE-019,37.5
+2027,Brazil,FL,Abroad Dental School 1,Periodontics,COURSE-181,66.66666666666666
+2027,Brazil,FL,Abroad Dental School 1,Restorative Dentistry,COURSE-145,55.55555555555555
+2027,Brazil,OH,Abroad Dental School 2,Oral Radiology,COURSE-070,41.66666666666667
+2027,Brazil,TX,Abroad Dental School 0,Prosthodontics,COURSE-036,46.666666666666664
+2027,Brazil,TX,Abroad Dental School 2,Periodontics,COURSE-014,29.166666666666668
+2027,Brazil,TX,Abroad Dental School 3,Restorative Dentistry,COURSE-179,57.14285714285715
+2027,Brazil,WA,Abroad Dental School 0,Prosthodontics,COURSE-172,60.0
+2027,Brazil,WA,Abroad Dental School 1,Oral Radiology,COURSE-137,51.85185185185185
+2027,Brazil,WA,Abroad Dental School 2,Restorative Dentistry,COURSE-062,62.5
+2027,Brazil,WA,Abroad Dental School 3,Restorative Dentistry,COURSE-235,25.0
+2027,Canada,CA,Abroad Dental School 0,Orthodontics,COURSE-144,40.74074074074075
+2027,Canada,CA,Abroad Dental School 3,Periodontics,COURSE-111,54.166666666666664
+2027,Canada,FL,Abroad Dental School 2,Orthodontics,COURSE-042,60.0
+2027,Canada,FL,Abroad Dental School 3,Periodontics,COURSE-099,50.0
+2027,Canada,IL,Abroad Dental School 1,Periodontics,COURSE-077,53.333333333333336
+2027,Canada,MA,Abroad Dental School 0,Restorative Dentistry,COURSE-208,70.83333333333334
+2027,Canada,MA,Abroad Dental School 1,Periodontics,COURSE-213,58.333333333333336
+2027,Canada,MA,Abroad Dental School 2,Orthodontics,COURSE-226,50.0
+2027,Canada,NY,Abroad Dental School 0,Restorative Dentistry,COURSE-000,72.22222222222221
+2027,Canada,OH,Abroad Dental School 2,Oral Radiology,COURSE-010,54.166666666666664
+2027,Canada,OH,Abroad Dental School 2,Oral Radiology,COURSE-090,63.63636363636363
+2027,Canada,TX,Abroad Dental School 3,Restorative Dentistry,COURSE-183,33.33333333333333
+2027,Canada,WA,Abroad Dental School 0,Restorative Dentistry,COURSE-064,52.38095238095239
+2027,Canada,WA,Abroad Dental School 3,Restorative Dentistry,COURSE-067,73.33333333333334
+2027,US,CA,CA Dental School 1,Orthodontics,COURSE-030,33.33333333333333
+2027,US,CA,CA Dental School 1,Orthodontics,COURSE-118,29.166666666666668
+2027,US,CA,CA Dental School 1,Orthodontics,COURSE-224,70.37037037037037
+2027,US,CA,CA Dental School 1,Periodontics,COURSE-122,52.38095238095239
+2027,US,CA,CA Dental School 1,Restorative Dentistry,COURSE-022,57.14285714285715
+2027,US,CA,CA Dental School 1,Restorative Dentistry,COURSE-117,41.66666666666667
+2027,US,CA,CA Dental School 2,Prosthodontics,COURSE-126,55.55555555555555
+2027,US,CA,CA Dental School 2,Restorative Dentistry,COURSE-037,48.14814814814816
+2027,US,CA,CA Dental School 3,Orthodontics,COURSE-134,36.66666666666667
+2027,US,CA,CA Dental School 3,Prosthodontics,COURSE-001,48.14814814814816
+2027,US,FL,FL Dental School 1,Oral Radiology,COURSE-124,66.66666666666666
+2027,US,FL,FL Dental School 1,Oral Radiology,COURSE-188,50.0
+2027,US,FL,FL Dental School 1,Prosthodontics,COURSE-192,50.0
+2027,US,FL,FL Dental School 1,Restorative Dentistry,COURSE-017,55.55555555555555
+2027,US,FL,FL Dental School 2,Oral Radiology,COURSE-004,41.66666666666667
+2027,US,FL,FL Dental School 2,Oral Radiology,COURSE-201,39.393939393939384
+2027,US,FL,FL Dental School 2,Restorative Dentistry,COURSE-133,46.666666666666664
+2027,US,FL,FL Dental School 3,Oral Radiology,COURSE-081,37.03703703703704
+2027,US,FL,FL Dental School 3,Periodontics,COURSE-231,43.33333333333333
+2027,US,FL,FL Dental School 3,Prosthodontics,COURSE-005,26.666666666666668
+2027,US,FL,FL Dental School 3,Restorative Dentistry,COURSE-053,54.166666666666664
+2027,US,IL,IL Dental School 1,Oral Radiology,COURSE-021,66.66666666666666
+2027,US,IL,IL Dental School 1,Oral Radiology,COURSE-212,48.14814814814816
+2027,US,IL,IL Dental School 1,Periodontics,COURSE-203,51.85185185185185
+2027,US,IL,IL Dental School 1,Periodontics,COURSE-205,66.66666666666666
+2027,US,IL,IL Dental School 1,Prosthodontics,COURSE-146,62.5
+2027,US,IL,IL Dental School 1,Prosthodontics,COURSE-173,60.60606060606061
+2027,US,IL,IL Dental School 1,Restorative Dentistry,COURSE-211,55.55555555555555
+2027,US,IL,IL Dental School 1,Restorative Dentistry,COURSE-236,37.5
+2027,US,IL,IL Dental School 2,Oral Radiology,COURSE-092,66.66666666666666
+2027,US,IL,IL Dental School 2,Periodontics,COURSE-025,48.14814814814816
+2027,US,IL,IL Dental School 3,Oral Radiology,COURSE-098,44.44444444444445
+2027,US,IL,IL Dental School 3,Prosthodontics,COURSE-163,74.07407407407408
+2027,US,IL,IL Dental School 3,Restorative Dentistry,COURSE-112,62.96296296296296
+2027,US,IL,IL Dental School 3,Restorative Dentistry,COURSE-190,55.55555555555555
+2027,US,MA,MA Dental School 1,Orthodontics,COURSE-178,38.888888888888886
+2027,US,MA,MA Dental School 1,Periodontics,COURSE-007,33.33333333333333
+2027,US,MA,MA Dental School 1,Periodontics,COURSE-106,60.60606060606061
+2027,US,MA,MA Dental School 2,Oral Radiology,COURSE-043,56.66666666666668
+2027,US,MA,MA Dental School 2,Oral Radiology,COURSE-110,55.55555555555555
+2027,US,MA,MA Dental School 2,Oral Radiology,COURSE-215,60.0
+2027,US,MA,MA Dental School 2,Periodontics,COURSE-023,54.54545454545454
+2027,US,MA,MA Dental School 2,Periodontics,COURSE-136,48.484848484848484
+2027,US,MA,MA Dental School 3,Oral Radiology,COURSE-158,52.38095238095239
+2027,US,MA,MA Dental School 3,Periodontics,COURSE-069,58.333333333333336
+2027,US,MA,MA Dental School 3,Periodontics,COURSE-237,46.666666666666664
+2027,US,MA,MA Dental School 3,Restorative Dentistry,COURSE-170,44.44444444444445
+2027,US,MA,MA Dental School 3,Restorative Dentistry,COURSE-202,33.33333333333333
+2027,US,NY,NY Dental School 1,Oral Radiology,COURSE-060,50.0
+2027,US,NY,NY Dental School 1,Orthodontics,COURSE-003,72.72727272727272
+2027,US,NY,NY Dental School 1,Orthodontics,COURSE-151,55.55555555555555
+2027,US,NY,NY Dental School 1,Periodontics,COURSE-165,56.66666666666668
+2027,US,NY,NY Dental School 2,Oral Radiology,COURSE-055,57.14285714285715
+2027,US,NY,NY Dental School 2,Orthodontics,COURSE-012,61.904761904761905
+2027,US,NY,NY Dental School 2,Periodontics,COURSE-074,60.0
+2027,US,NY,NY Dental School 2,Periodontics,COURSE-078,51.85185185185185
+2027,US,NY,NY Dental School 2,Periodontics,COURSE-222,44.44444444444445
+2027,US,NY,NY Dental School 3,Periodontics,COURSE-184,54.166666666666664
+2027,US,NY,NY Dental School 3,Prosthodontics,COURSE-185,43.33333333333333
+2027,US,OH,OH Dental School 1,Orthodontics,COURSE-135,51.85185185185185
+2027,US,OH,OH Dental School 1,Periodontics,COURSE-200,41.66666666666667
+2027,US,OH,OH Dental School 1,Periodontics,COURSE-216,23.809523809523807
+2027,US,OH,OH Dental School 1,Restorative Dentistry,COURSE-104,40.00000000000001
+2027,US,OH,OH Dental School 2,Oral Radiology,COURSE-120,37.03703703703704
+2027,US,OH,OH Dental School 2,Oral Radiology,COURSE-209,50.0
+2027,US,OH,OH Dental School 3,Periodontics,COURSE-119,66.66666666666666
+2027,US,OH,OH Dental School 3,Periodontics,COURSE-228,22.222222222222225
+2027,US,OH,OH Dental School 3,Restorative Dentistry,COURSE-129,36.66666666666667
+2027,US,TX,TX Dental School 1,Oral Radiology,COURSE-116,38.888888888888886
+2027,US,TX,TX Dental School 1,Oral Radiology,COURSE-210,66.66666666666666
+2027,US,TX,TX Dental School 2,Oral Radiology,COURSE-156,46.666666666666664
+2027,US,TX,TX Dental School 2,Orthodontics,COURSE-221,45.83333333333333
+2027,US,TX,TX Dental School 2,Periodontics,COURSE-032,54.54545454545454
+2027,US,TX,TX Dental School 2,Periodontics,COURSE-193,41.66666666666667
+2027,US,TX,TX Dental School 2,Restorative Dentistry,COURSE-127,51.85185185185185
+2027,US,TX,TX Dental School 3,Orthodontics,COURSE-161,56.66666666666668
+2027,US,TX,TX Dental School 3,Prosthodontics,COURSE-167,55.55555555555555
+2027,US,TX,TX Dental School 3,Restorative Dentistry,COURSE-171,40.00000000000001
+2027,US,TX,TX Dental School 3,Restorative Dentistry,COURSE-232,29.166666666666668
+2027,US,WA,WA Dental School 1,Periodontics,COURSE-013,70.0
+2027,US,WA,WA Dental School 1,Restorative Dentistry,COURSE-024,74.07407407407408
+2027,US,WA,WA Dental School 1,Restorative Dentistry,COURSE-130,42.42424242424243
+2027,US,WA,WA Dental School 2,Orthodontics,COURSE-155,63.33333333333333
+2027,US,WA,WA Dental School 2,Prosthodontics,COURSE-198,59.25925925925925
+2027,US,WA,WA Dental School 2,Restorative Dentistry,COURSE-162,44.44444444444445
+2027,US,WA,WA Dental School 3,Oral Radiology,COURSE-189,55.55555555555555
+2027,US,WA,WA Dental School 3,Oral Radiology,COURSE-238,42.857142857142854

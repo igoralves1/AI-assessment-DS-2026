@@ -1,0 +1,137 @@
+country,A02,A03,A06,benchmark_2026,benchmark_2027
+Brazil,CA,Abroad Dental School 1,Orthodontics,49.85569985569986,
+Brazil,CA,Abroad Dental School 3,Orthodontics,,46.96849446849446
+Brazil,CA,Abroad Dental School 3,Restorative Dentistry,51.67388167388167,
+Brazil,FL,Abroad Dental School 0,Orthodontics,49.63203463203463,
+Brazil,FL,Abroad Dental School 0,Restorative Dentistry,51.27344877344876,
+Brazil,FL,Abroad Dental School 1,Periodontics,,50.281385281385276
+Brazil,FL,Abroad Dental School 1,Restorative Dentistry,,52.81385281385281
+Brazil,FL,Abroad Dental School 2,Periodontics,52.48316498316498,
+Brazil,OH,Abroad Dental School 2,Oral Radiology,,51.63780663780663
+Brazil,OH,Abroad Dental School 2,Prosthodontics,50.59163059163059,
+Brazil,OH,Abroad Dental School 3,Prosthodontics,50.563973063973066,
+Brazil,TX,Abroad Dental School 0,Prosthodontics,,54.13419913419912
+Brazil,TX,Abroad Dental School 2,Periodontics,,40.061327561327566
+Brazil,TX,Abroad Dental School 3,Periodontics,55.99074074074074,
+Brazil,TX,Abroad Dental School 3,Restorative Dentistry,,47.6070226070226
+Brazil,WA,Abroad Dental School 0,Prosthodontics,,42.77056277056277
+Brazil,WA,Abroad Dental School 1,Oral Radiology,,45.34632034632035
+Brazil,WA,Abroad Dental School 2,Restorative Dentistry,,52.442279942279946
+Brazil,WA,Abroad Dental School 3,Restorative Dentistry,,46.91438191438191
+Canada,CA,Abroad Dental School 0,Orthodontics,,57.49158249158248
+Canada,CA,Abroad Dental School 1,Oral Radiology,51.93001443001444,
+Canada,CA,Abroad Dental School 1,Prosthodontics,44.47330447330447,
+Canada,CA,Abroad Dental School 3,Oral Radiology,46.69126328217238,
+Canada,CA,Abroad Dental School 3,Periodontics,,56.335978835978835
+Canada,FL,Abroad Dental School 0,Prosthodontics,51.77489177489176,
+Canada,FL,Abroad Dental School 2,Orthodontics,,49.253246753246756
+Canada,FL,Abroad Dental School 3,Oral Radiology,50.84175084175084,
+Canada,FL,Abroad Dental School 3,Periodontics,53.690476190476176,52.42424242424242
+Canada,IL,Abroad Dental School 1,Periodontics,,56.12914862914863
+Canada,MA,Abroad Dental School 0,Restorative Dentistry,,43.84199134199134
+Canada,MA,Abroad Dental School 1,Oral Radiology,48.3068783068783,
+Canada,MA,Abroad Dental School 1,Orthodontics,44.427609427609426,
+Canada,MA,Abroad Dental School 1,Periodontics,,57.22462722462722
+Canada,MA,Abroad Dental School 2,Orthodontics,,48.43795093795093
+Canada,MA,Abroad Dental School 3,Prosthodontics,68.4824434824435,
+Canada,NY,Abroad Dental School 0,Restorative Dentistry,,53.401875901875904
+Canada,NY,Abroad Dental School 3,Oral Radiology,54.76671476671477,
+Canada,NY,Abroad Dental School 3,Prosthodontics,44.26450653723381,
+Canada,OH,Abroad Dental School 2,Oral Radiology,,57.863100704009796
+Canada,OH,Abroad Dental School 2,Prosthodontics,49.15223665223666,
+Canada,TX,Abroad Dental School 1,Oral Radiology,59.94949494949494,
+Canada,TX,Abroad Dental School 3,Restorative Dentistry,,51.22053872053873
+Canada,WA,Abroad Dental School 0,Restorative Dentistry,,53.49927849927849
+Canada,WA,Abroad Dental School 1,Orthodontics,48.28698237789147,
+Canada,WA,Abroad Dental School 3,Restorative Dentistry,,51.63780663780664
+US,CA,CA Dental School 1,Oral Radiology,43.0026455026455,
+US,CA,CA Dental School 1,Orthodontics,48.55699855699856,53.24675324675324
+US,CA,CA Dental School 1,Periodontics,,50.27777777777778
+US,CA,CA Dental School 1,Prosthodontics,44.27549302549302,
+US,CA,CA Dental School 1,Restorative Dentistry,57.84030784030784,51.88552188552188
+US,CA,CA Dental School 2,Orthodontics,46.19841269841269,
+US,CA,CA Dental School 2,Prosthodontics,,61.98773448773449
+US,CA,CA Dental School 2,Restorative Dentistry,,55.70827320827322
+US,CA,CA Dental School 3,Orthodontics,,46.95286195286196
+US,CA,CA Dental School 3,Prosthodontics,55.01082251082251,55.555555555555564
+US,CA,CA Dental School 3,Restorative Dentistry,55.49603174603175,
+US,FL,FL Dental School 1,Oral Radiology,,53.09343434343433
+US,FL,FL Dental School 1,Prosthodontics,,49.36267436267437
+US,FL,FL Dental School 1,Restorative Dentistry,52.519240019240016,58.94660894660895
+US,FL,FL Dental School 2,Oral Radiology,54.51499118165785,48.81083562901744
+US,FL,FL Dental School 2,Orthodontics,56.474266474266464,
+US,FL,FL Dental School 2,Restorative Dentistry,49.053030303030305,50.7936507936508
+US,FL,FL Dental School 3,Oral Radiology,,48.691678691678696
+US,FL,FL Dental School 3,Orthodontics,47.481962481962476,
+US,FL,FL Dental School 3,Periodontics,46.14838864838865,50.2020202020202
+US,FL,FL Dental School 3,Prosthodontics,43.99350649350649,50.56277056277057
+US,FL,FL Dental School 3,Restorative Dentistry,46.97330447330447,54.29413179413179
+US,IL,IL Dental School 1,Oral Radiology,,46.65464165464166
+US,IL,IL Dental School 1,Periodontics,52.68759018759019,48.16137566137566
+US,IL,IL Dental School 1,Prosthodontics,46.50613275613274,50.72680265862084
+US,IL,IL Dental School 1,Restorative Dentistry,44.643257976591315,46.91438191438192
+US,IL,IL Dental School 2,Oral Radiology,44.256854256854254,46.500721500721504
+US,IL,IL Dental School 2,Orthodontics,48.785473785473776,
+US,IL,IL Dental School 2,Periodontics,53.52633477633478,54.04882154882155
+US,IL,IL Dental School 2,Prosthodontics,47.73749398749398,
+US,IL,IL Dental School 2,Restorative Dentistry,46.35653067471249,
+US,IL,IL Dental School 3,Oral Radiology,37.57936507936508,45.732323232323225
+US,IL,IL Dental School 3,Prosthodontics,,50.24531024531024
+US,IL,IL Dental School 3,Restorative Dentistry,46.44540644540644,48.376022126022114
+US,MA,MA Dental School 1,Orthodontics,55.4515392015392,45.8044733044733
+US,MA,MA Dental School 1,Periodontics,51.90541781450872,52.81434474616293
+US,MA,MA Dental School 1,Prosthodontics,54.99518999519,
+US,MA,MA Dental School 1,Restorative Dentistry,52.9599567099567,
+US,MA,MA Dental School 2,Oral Radiology,,56.239778739778735
+US,MA,MA Dental School 2,Orthodontics,51.293636217878635,
+US,MA,MA Dental School 2,Periodontics,,50.78709169618261
+US,MA,MA Dental School 2,Prosthodontics,47.327823691460054,
+US,MA,MA Dental School 3,Oral Radiology,43.03992303992303,46.82539682539682
+US,MA,MA Dental School 3,Orthodontics,60.42929292929293,
+US,MA,MA Dental School 3,Periodontics,,56.70935545935545
+US,MA,MA Dental School 3,Restorative Dentistry,54.65127465127464,46.987734487734485
+US,NY,NY Dental School 1,Oral Radiology,40.8080808080808,41.702741702741704
+US,NY,NY Dental School 1,Orthodontics,46.674482924482916,56.186978005159816
+US,NY,NY Dental School 1,Periodontics,50.332491582491585,50.404040404040394
+US,NY,NY Dental School 1,Restorative Dentistry,61.76046176046175,
+US,NY,NY Dental School 2,Oral Radiology,52.14646464646464,46.74963924963925
+US,NY,NY Dental School 2,Orthodontics,55.3839258384713,56.29509379509379
+US,NY,NY Dental School 2,Periodontics,,51.73480840147506
+US,NY,NY Dental School 2,Restorative Dentistry,52.313557654466734,
+US,NY,NY Dental School 3,Oral Radiology,49.59796376463043,
+US,NY,NY Dental School 3,Orthodontics,48.629148629148624,
+US,NY,NY Dental School 3,Periodontics,,52.68999518999519
+US,NY,NY Dental School 3,Prosthodontics,55.98845598845598,60.76479076479077
+US,NY,NY Dental School 3,Restorative Dentistry,50.22787397787398,
+US,OH,OH Dental School 1,Oral Radiology,46.880165289256205,
+US,OH,OH Dental School 1,Orthodontics,63.69047619047619,53.745791245791246
+US,OH,OH Dental School 1,Periodontics,44.261664261664265,47.53607503607503
+US,OH,OH Dental School 1,Restorative Dentistry,,48.38383838383838
+US,OH,OH Dental School 2,Oral Radiology,,51.052188552188554
+US,OH,OH Dental School 2,Orthodontics,43.81794131794132,
+US,OH,OH Dental School 2,Periodontics,48.54978354978355,
+US,OH,OH Dental School 3,Orthodontics,52.66354016354016,
+US,OH,OH Dental School 3,Periodontics,49.92664742664743,55.70707070707071
+US,OH,OH Dental School 3,Prosthodontics,53.455387205387204,
+US,OH,OH Dental School 3,Restorative Dentistry,,49.045214045214045
+US,TX,TX Dental School 1,Oral Radiology,55.47138047138046,44.457070707070706
+US,TX,TX Dental School 1,Orthodontics,40.08658008658009,
+US,TX,TX Dental School 1,Prosthodontics,43.08441558441558,
+US,TX,TX Dental School 2,Oral Radiology,,47.72727272727273
+US,TX,TX Dental School 2,Orthodontics,,39.758297258297254
+US,TX,TX Dental School 2,Periodontics,48.83898508898509,47.58756395120031
+US,TX,TX Dental School 2,Restorative Dentistry,45.005411255411246,54.57551707551707
+US,TX,TX Dental School 3,Oral Radiology,49.42460317460318,
+US,TX,TX Dental School 3,Orthodontics,49.19191919191918,45.003607503607505
+US,TX,TX Dental School 3,Periodontics,52.93951418951419,
+US,TX,TX Dental School 3,Prosthodontics,,55.56397306397305
+US,TX,TX Dental School 3,Restorative Dentistry,48.027898027898026,49.722823472823464
+US,WA,WA Dental School 1,Oral Radiology,46.95526695526696,
+US,WA,WA Dental School 1,Orthodontics,55.310245310245314,
+US,WA,WA Dental School 1,Periodontics,52.41582491582491,63.506493506493506
+US,WA,WA Dental School 1,Restorative Dentistry,50.21324354657688,50.1913616686344
+US,WA,WA Dental School 2,Orthodontics,,54.531024531024535
+US,WA,WA Dental School 2,Prosthodontics,45.606060606060595,48.96584896584897
+US,WA,WA Dental School 2,Restorative Dentistry,,47.72727272727273
+US,WA,WA Dental School 3,Oral Radiology,,50.349927849927845
+US,WA,WA Dental School 3,Restorative Dentistry,49.71320346320346,

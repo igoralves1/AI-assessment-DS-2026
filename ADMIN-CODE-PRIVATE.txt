@@ -1,0 +1,6 @@
+ICARB-D research-team admin code (questionnaire page #/admin)
+
+ICARB-EE2E-NRTW
+
+Keep this private. Only its SHA-256 hash is in the public code (src/config.js).
+For the storage server, start it with ADMIN_TOKEN set to this same code.
